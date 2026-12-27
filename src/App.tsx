@@ -40,6 +40,10 @@ export default function App() {
   function dispatch(a:GameAction){
     if(!state||busy)return;
     if((a.type==='BUY_TICKET'||a.type==='BUY_SOUVENIR')&&!confirm(a.type==='BUY_TICKET'?'Purchase a ticket to '+CITIES[a.toCityId].name+'?':'Buy this souvenir for £60 equivalent?'))return;
+    if(a.type==='DISMISS_CARD_MODAL'&&state.activeCardModal?.markerTicket){
+      setSelectedCityId(state.players[state.turnOrder[state.activePlayerIndex]].currentCityId);
+      if(speed){lock(true);setTimeout(()=>lock(false),1100*speed)}
+    }
     preview(null);
     const next=applyAction(state,a);
     if(a.type==='ROLL_PERIMETER'||a.type==='ROLL_TRANSIT'){

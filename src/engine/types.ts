@@ -195,6 +195,8 @@ export interface PendingCardModal {
   text: string;
   effectSummary: string;
   ignoredReason?: string;
+  /** Display the risk marker until the traveller acknowledges the new destination. */
+  markerTicket?: ActiveTicket;
 }
 
 export interface TradeOffer {

@@ -419,9 +419,9 @@ function applyTransitStep(
         nextModal = {
           deck: 'risk',
           cardId: card.id,
-          title: card.title,
-          text: card.text,
-          effectSummary: 'No effect — returned to bottom of deck.',
+          title: 'No change of route',
+          text: `Skipped card: ${card.title}. Your ticket to ${CITIES[ticket.toCityId].name} remains valid.`,
+          effectSummary: `Stay on step ${res.newStepIndex} of ${ticket.totalSteps}.`,
           ignoredReason: `Does not apply to ${ticket.mode.toUpperCase()} travel.`,
         };
         logEntries.push(`RISK card "${card.title}" ignored (does not apply to ${ticket.mode}).`);
@@ -479,6 +479,8 @@ function applyTransitStep(
           title: card.title,
           text: card.text,
           effectSummary,
+          markerTicket: card.effect.type === 'DIVERT_TO_CITY' || card.effect.type === 'RETURN_TO_ORIGIN'
+            ? { ...ticket, stepIndex: res.newStepIndex } : undefined,
         };
         logEntries.push(`RISK card "${card.title}": ${effectSummary}`);
       }

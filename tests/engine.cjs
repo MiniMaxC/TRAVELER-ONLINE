@@ -26,3 +26,34 @@ for(let size=2;size<=6;size++){
 }
 assert.equal(computePerimeterMove(31,2).passedOrLandedBank,true);
 console.log('Engine checks passed');
+
+const {RISK_CARDS,ROUTES,riskAppliesToMode}=require('../src/engine/index.ts');
+for(const card of RISK_CARDS.filter(c=>c.effect.type==='DIVERT_TO_CITY')){
+  for(const mode of new Set(ROUTES.map(r=>r.mode))){
+    const route=ROUTES.find(r=>r.mode===mode&&r.markers.includes('R')&&r.from!==card.effect.targetCityId);
+    if(!route)continue;
+    const s=createInitialGameState(['A','B']);
+    const id=s.turnOrder[0], step=route.markers.indexOf('R')+1;
+    s.phase='TRANSIT_TURN';
+    Object.assign(s.players[id],{mode:'IN_TRANSIT',currentCityId:route.from,activeTicket:{
+      routeId:route.id,fromCityId:route.from,toCityId:route.to,mode,totalSteps:route.steps,stepIndex:step-1
+    }});
+    s.decks.riskDraw=[card.id];
+    const drawn=applyAction(s,{type:'ROLL_TRANSIT',roll:1});
+    assert.equal(drawn.activeCardModal.cardId,card.id);
+    const dismissed=applyAction(JSON.parse(JSON.stringify(drawn)),{type:'DISMISS_CARD_MODAL'});
+    const player=dismissed.players[id];
+    if(riskAppliesToMode(card,mode)){
+      assert.equal(player.currentCityId,card.effect.targetCityId);
+      assert.equal(player.activeTicket,null);
+      assert.equal(player.mode,'IN_CITY');
+      assert.equal(drawn.activeCardModal.markerTicket.stepIndex,step);
+      assert.equal(applyAction(dismissed,{type:'END_TURN'}).players[id].currentCityId,card.effect.targetCityId);
+    }else{
+      assert.ok(drawn.activeCardModal.ignoredReason);
+      assert.equal(player.activeTicket.stepIndex,step);
+      assert.ok(!drawn.activeCardModal.text.includes(card.text));
+    }
+  }
+}
+console.log('Risk diversion checks passed');

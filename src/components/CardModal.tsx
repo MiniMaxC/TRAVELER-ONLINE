@@ -21,7 +21,7 @@ export function CardModal({ modal, onDismiss }: CardModalProps) {
           <strong>Outcome:</strong> {modal.effectSummary}
         </p>
         <button type="button" className="btn-primary" onClick={onDismiss}>
-          Continue
+          {modal.markerTicket ? 'Show arrival on map →' : 'Continue'}
         </button>
       </div>
     </div>

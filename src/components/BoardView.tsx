@@ -244,15 +244,18 @@ export function BoardView({ route,speed,state, selectedCityId, onSelectCity }: B
   const [zoom,setZoom]=useState(1);
   const [pan,move]=useState([0,0]);
   const surface=useRef<SVGSVGElement>(null);
-  const last=useRef(state);
+  const marker=state.activeCardModal?.markerTicket;
+  const displayPlayer=marker ? {...activePlayer,activeTicket:marker} : activePlayer;
+  const last=useRef(state.players);
   const drag=useRef(false);
   useLayoutEffect(()=>{
-    const old=last.current.players[activePlayerId];
-    last.current=state;
+    const old=last.current[activePlayerId];
+    last.current=marker?{...state.players,[activePlayerId]:displayPlayer}:state.players;
     const svg=surface.current;
+    if(old?.activeTicket && !marker && old.currentCityId!==activePlayer.currentCityId && zoom>1)scale(1);
     if(!old||!svg||!speed)return;
     const count=(activePlayer.outerTokenIndex-old.outerTokenIndex+32)%32;
-    const a=getInnerTokenPosition(old),b=getInnerTokenPosition(activePlayer);
+    const a=getInnerTokenPosition(old),b=getInnerTokenPosition(displayPlayer);
     const duration=950*speed;
     if(count){
       const frames:Keyframe[]=[];
@@ -267,7 +270,7 @@ export function BoardView({ route,speed,state, selectedCityId, onSelectCity }: B
       svg.querySelector('.travelling')?.animate([{transform:'translate('+(a.mx-b.mx)+'px,'+(a.my-b.my)+'px)'},{transform:'translate(0px,0px)'}],{duration});
     }else return;
     const dest=getPerimeterRect(activePlayer.outerTokenIndex);
-    if(zoom===1)svg.animate([{transform:'scale(1)'},{transform:'scale(1.32)',offset:.4},{transform:'scale(1)'}],{duration:1100*speed,easing:'ease-in-out'});
+    if(zoom===1||old.currentCityId!==activePlayer.currentCityId)svg.animate([{transform:'scale(1)'},{transform:'scale(1.32)',offset:.4},{transform:'scale(1)'}],{duration:1100*speed,easing:'ease-in-out'});
     svg.style.transformOrigin=(count?dest.x+60:b.mx)/12+'% '+(count?dest.y+47:b.my)/7.6+'%';
   },[state,speed,zoom,activePlayer,activePlayerId]);
   function scale(z:number){setZoom(Math.max(1,Math.min(3,z)));move([0,0]);if(surface.current)surface.current.style.transformOrigin='center'}
@@ -464,7 +467,7 @@ export function BoardView({ route,speed,state, selectedCityId, onSelectCity }: B
         {Object.values(state.players)
           .filter((p) => p.mode !== 'BANKRUPT')
           .map((p, idx) => {
-            const { mx, my } = getInnerTokenPosition(p);
+            const { mx, my } = getInnerTokenPosition(p.id===activePlayerId?displayPlayer:p);
             const offsetAngle = (idx * Math.PI * 2) / Math.max(1, state.turnOrder.length);
             const dx = Math.cos(offsetAngle) * 10;
             const dy = Math.sin(offsetAngle) * 10;
