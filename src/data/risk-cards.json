@@ -1,0 +1,188 @@
+{
+  "_note": "Playable starter Risk deck modeled on Travel Go rules. Replace entries with exact wording, applicableModes, and quantities from your physical deck when ready.",
+  "cards": [
+    {
+      "id": "risk_return_keep",
+      "title": "Mechanical Trouble",
+      "text": "Return to your point of embarkation immediately. You keep your current travel ticket and may resume on your next turn.",
+      "quantity": 3,
+      "applicableModes": [
+        "air",
+        "sea",
+        "rail",
+        "road",
+        "rail_sea"
+      ],
+      "effect": {
+        "type": "RETURN_TO_ORIGIN",
+        "keepTicket": true
+      }
+    },
+    {
+      "id": "risk_return_surrender",
+      "title": "Service Cancelled",
+      "text": "Return to your point of embarkation and surrender your ticket. You must purchase a new ticket before departing again.",
+      "quantity": 2,
+      "applicableModes": [
+        "air",
+        "sea",
+        "rail",
+        "road",
+        "rail_sea"
+      ],
+      "effect": {
+        "type": "RETURN_TO_ORIGIN",
+        "keepTicket": false
+      }
+    },
+    {
+      "id": "risk_divert_casablanca",
+      "title": "Plane Diverted \u2014 Casablanca",
+      "text": "AIR ONLY: Severe weather diverts your flight to Casablanca. Surrender your ticket and buy a new one in Francs.",
+      "quantity": 2,
+      "applicableModes": [
+        "air"
+      ],
+      "effect": {
+        "type": "DIVERT_TO_CITY",
+        "targetCityId": "casablanca",
+        "surrenderTicket": true
+      }
+    },
+    {
+      "id": "risk_divert_cairo",
+      "title": "Plane Diverted \u2014 Cairo",
+      "text": "AIR ONLY: Sandstorm forces an unscheduled landing in Cairo. Surrender your ticket and buy a new one in Piastres.",
+      "quantity": 1,
+      "applicableModes": [
+        "air"
+      ],
+      "effect": {
+        "type": "DIVERT_TO_CITY",
+        "targetCityId": "cairo",
+        "surrenderTicket": true
+      }
+    },
+    {
+      "id": "risk_divert_honolulu",
+      "title": "Severe Storm \u2014 Honolulu",
+      "text": "SEA ONLY: Your vessel puts into Honolulu for repairs. Surrender your ticket and buy a new one in Dollars.",
+      "quantity": 2,
+      "applicableModes": [
+        "sea",
+        "rail_sea"
+      ],
+      "effect": {
+        "type": "DIVERT_TO_CITY",
+        "targetCityId": "honolulu",
+        "surrenderTicket": true
+      }
+    },
+    {
+      "id": "risk_divert_ascension",
+      "title": "Rough Seas \u2014 Ascension Island",
+      "text": "SEA ONLY: Engine failure forces a stop at Ascension Island. Surrender your ticket and buy a new one in Sterling.",
+      "quantity": 1,
+      "applicableModes": [
+        "sea",
+        "rail_sea"
+      ],
+      "effect": {
+        "type": "DIVERT_TO_CITY",
+        "targetCityId": "ascension_island",
+        "surrenderTicket": true
+      }
+    },
+    {
+      "id": "risk_divert_perth",
+      "title": "Gale Warning \u2014 Perth",
+      "text": "SEA ONLY: Ship diverted to Perth, Australia. Surrender your ticket and buy a new one in Sterling.",
+      "quantity": 1,
+      "applicableModes": [
+        "sea",
+        "rail_sea"
+      ],
+      "effect": {
+        "type": "DIVERT_TO_CITY",
+        "targetCityId": "perth",
+        "surrenderTicket": true
+      }
+    },
+    {
+      "id": "risk_divert_mombasa",
+      "title": "Track Washout \u2014 Mombasa",
+      "text": "RAIL/ROAD ONLY: Detoured to Mombasa. Surrender your ticket and arrange onward travel in Sterling.",
+      "quantity": 1,
+      "applicableModes": [
+        "rail",
+        "road",
+        "rail_sea"
+      ],
+      "effect": {
+        "type": "DIVERT_TO_CITY",
+        "targetCityId": "mombasa",
+        "surrenderTicket": true
+      }
+    },
+    {
+      "id": "risk_miss_turn_air",
+      "title": "Fog at Airport",
+      "text": "AIR ONLY: Grounded by dense fog. Miss 1 turn.",
+      "quantity": 2,
+      "applicableModes": [
+        "air"
+      ],
+      "effect": {
+        "type": "MISS_TURNS",
+        "turns": 1
+      }
+    },
+    {
+      "id": "risk_miss_turn_sea",
+      "title": "Port Strike",
+      "text": "SEA ONLY: Dockworkers on strike. Miss 1 turn.",
+      "quantity": 2,
+      "applicableModes": [
+        "sea",
+        "rail_sea"
+      ],
+      "effect": {
+        "type": "MISS_TURNS",
+        "turns": 1
+      }
+    },
+    {
+      "id": "risk_miss_turn_land",
+      "title": "Border Inspection Delay",
+      "text": "RAIL/ROAD ONLY: Delayed at frontier checkpoint. Miss 1 turn.",
+      "quantity": 1,
+      "applicableModes": [
+        "rail",
+        "road",
+        "rail_sea"
+      ],
+      "effect": {
+        "type": "MISS_TURNS",
+        "turns": 1
+      }
+    },
+    {
+      "id": "risk_penalty_excess_baggage",
+      "title": "Excess Baggage Surcharge (\u00a340)",
+      "text": "Pay \u00a340 Sterling equivalent (in any currency) to the Bank.",
+      "quantity": 2,
+      "applicableModes": [
+        "air",
+        "sea",
+        "rail",
+        "road",
+        "rail_sea"
+      ],
+      "effect": {
+        "type": "PAY_PENALTY",
+        "sterlingAmount": 40,
+        "localCurrency": false
+      }
+    }
+  ]
+}

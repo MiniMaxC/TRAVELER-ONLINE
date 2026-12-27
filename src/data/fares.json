@@ -1,0 +1,1130 @@
+{
+  "archangel": {
+    "name": "Archangel",
+    "currency": "RUB",
+    "routes": [
+      {
+        "to": "london",
+        "mode": "sea",
+        "sterling": 50,
+        "local": 125
+      },
+      {
+        "to": "moscow",
+        "mode": "rail",
+        "sterling": 20,
+        "local": 50
+      }
+    ]
+  },
+  "arica": {
+    "name": "Arica (S. America)",
+    "currency": "ARS",
+    "routes": [
+      {
+        "to": "san_francisco",
+        "mode": "sea",
+        "sterling": 90,
+        "local": 4500
+      },
+      {
+        "to": "buenos_aires",
+        "mode": "sea",
+        "sterling": 60,
+        "local": 3000
+      },
+      {
+        "to": "rio_de_janeiro",
+        "mode": "rail",
+        "sterling": 30,
+        "local": 1500
+      }
+    ]
+  },
+  "ascension_island": {
+    "name": "Ascension Island",
+    "currency": "GBP",
+    "routes": [
+      {
+        "to": "casablanca",
+        "mode": "sea",
+        "sterling": 40,
+        "local": 40
+      },
+      {
+        "to": "buenos_aires",
+        "mode": "sea",
+        "sterling": 40,
+        "local": 40
+      },
+      {
+        "to": "cape_town",
+        "mode": "sea",
+        "sterling": 40,
+        "local": 40
+      }
+    ]
+  },
+  "bahamas": {
+    "name": "Bahamas",
+    "currency": "GBP",
+    "routes": [
+      {
+        "to": "mexico_city",
+        "mode": "air",
+        "sterling": 30,
+        "local": 30
+      },
+      {
+        "to": "new_york",
+        "mode": "sea",
+        "sterling": 20,
+        "local": 20
+      },
+      {
+        "to": "rio_de_janeiro",
+        "mode": "sea",
+        "sterling": 50,
+        "local": 50
+      }
+    ]
+  },
+  "berlin": {
+    "name": "Berlin",
+    "currency": "DEM",
+    "routes": [
+      {
+        "to": "rome",
+        "mode": "air",
+        "sterling": 50,
+        "local": 500
+      },
+      {
+        "to": "rome",
+        "mode": "road",
+        "sterling": 20,
+        "local": 200
+      },
+      {
+        "to": "moscow",
+        "mode": "air",
+        "sterling": 70,
+        "local": 700
+      },
+      {
+        "to": "moscow",
+        "mode": "road",
+        "sterling": 40,
+        "local": 400
+      },
+      {
+        "to": "moscow",
+        "mode": "rail",
+        "sterling": 30,
+        "local": 300
+      },
+      {
+        "to": "london",
+        "mode": "air",
+        "sterling": 40,
+        "local": 400
+      },
+      {
+        "to": "paris",
+        "mode": "air",
+        "sterling": 40,
+        "local": 400
+      },
+      {
+        "to": "paris",
+        "mode": "road",
+        "sterling": 10,
+        "local": 100
+      }
+    ]
+  },
+  "bombay": {
+    "name": "Bombay",
+    "currency": "INR",
+    "routes": [
+      {
+        "to": "sydney",
+        "mode": "rail_sea",
+        "sterling": 70,
+        "local": 700
+      },
+      {
+        "to": "sydney",
+        "mode": "air",
+        "sterling": 150,
+        "local": 1500
+      },
+      {
+        "to": "sydney",
+        "mode": "sea",
+        "sterling": 80,
+        "local": 800
+      },
+      {
+        "to": "moscow",
+        "mode": "air",
+        "sterling": 80,
+        "local": 800
+      },
+      {
+        "to": "hong_kong",
+        "mode": "air",
+        "sterling": 60,
+        "local": 600
+      },
+      {
+        "to": "tokyo",
+        "mode": "sea",
+        "sterling": 100,
+        "local": 1000
+      },
+      {
+        "to": "cape_town",
+        "mode": "air",
+        "sterling": 100,
+        "local": 1000
+      },
+      {
+        "to": "cape_town",
+        "mode": "sea",
+        "sterling": 50,
+        "local": 500
+      },
+      {
+        "to": "cairo",
+        "mode": "sea",
+        "sterling": 40,
+        "local": 400
+      },
+      {
+        "to": "cairo",
+        "mode": "air",
+        "sterling": 50,
+        "local": 500
+      },
+      {
+        "to": "rome",
+        "mode": "air",
+        "sterling": 80,
+        "local": 800
+      }
+    ]
+  },
+  "buenos_aires": {
+    "name": "Buenos Aires",
+    "currency": "ARS",
+    "routes": [
+      {
+        "to": "cape_town",
+        "mode": "air",
+        "sterling": 100,
+        "local": 5000
+      },
+      {
+        "to": "cape_town",
+        "mode": "sea",
+        "sterling": 50,
+        "local": 2500
+      },
+      {
+        "to": "casablanca",
+        "mode": "sea",
+        "sterling": 60,
+        "local": 3000
+      },
+      {
+        "to": "san_francisco",
+        "mode": "sea",
+        "sterling": 150,
+        "local": 7500
+      },
+      {
+        "to": "rio_de_janeiro",
+        "mode": "road",
+        "sterling": 30,
+        "local": 1500
+      },
+      {
+        "to": "rio_de_janeiro",
+        "mode": "sea",
+        "sterling": 10,
+        "local": 500
+      },
+      {
+        "to": "mexico_city",
+        "mode": "air",
+        "sterling": 100,
+        "local": 5000
+      }
+    ]
+  },
+  "cairo": {
+    "name": "Cairo",
+    "currency": "EGP",
+    "routes": [
+      {
+        "to": "rome",
+        "mode": "air",
+        "sterling": 30,
+        "local": 3000
+      },
+      {
+        "to": "bombay",
+        "mode": "air",
+        "sterling": 50,
+        "local": 5000
+      },
+      {
+        "to": "bombay",
+        "mode": "sea",
+        "sterling": 40,
+        "local": 4000
+      },
+      {
+        "to": "cape_town",
+        "mode": "road",
+        "sterling": 80,
+        "local": 8000
+      },
+      {
+        "to": "cape_town",
+        "mode": "air",
+        "sterling": 100,
+        "local": 10000
+      },
+      {
+        "to": "casablanca",
+        "mode": "road",
+        "sterling": 40,
+        "local": 4000
+      }
+    ]
+  },
+  "cape_town": {
+    "name": "Cape Town",
+    "currency": "GBP",
+    "routes": [
+      {
+        "to": "bombay",
+        "mode": "air",
+        "sterling": 100,
+        "local": 100
+      },
+      {
+        "to": "bombay",
+        "mode": "sea",
+        "sterling": 50,
+        "local": 50
+      },
+      {
+        "to": "sydney",
+        "mode": "sea",
+        "sterling": 120,
+        "local": 120
+      },
+      {
+        "to": "sydney",
+        "mode": "air",
+        "sterling": 150,
+        "local": 150
+      },
+      {
+        "to": "buenos_aires",
+        "mode": "sea",
+        "sterling": 50,
+        "local": 50
+      },
+      {
+        "to": "buenos_aires",
+        "mode": "air",
+        "sterling": 100,
+        "local": 100
+      },
+      {
+        "to": "casablanca",
+        "mode": "road",
+        "sterling": 100,
+        "local": 100
+      },
+      {
+        "to": "casablanca",
+        "mode": "sea",
+        "sterling": 70,
+        "local": 70
+      },
+      {
+        "to": "cairo",
+        "mode": "air",
+        "sterling": 100,
+        "local": 100
+      },
+      {
+        "to": "cairo",
+        "mode": "road",
+        "sterling": 80,
+        "local": 80
+      },
+      {
+        "to": "tokyo",
+        "mode": "sea",
+        "sterling": 150,
+        "local": 150
+      }
+    ]
+  },
+  "casablanca": {
+    "name": "Casablanca",
+    "currency": "FRF",
+    "routes": [
+      {
+        "to": "cape_town",
+        "mode": "sea",
+        "sterling": 70,
+        "local": 700
+      },
+      {
+        "to": "cape_town",
+        "mode": "road",
+        "sterling": 100,
+        "local": 1000
+      },
+      {
+        "to": "cairo",
+        "mode": "road",
+        "sterling": 40,
+        "local": 400
+      },
+      {
+        "to": "london",
+        "mode": "sea",
+        "sterling": 30,
+        "local": 300
+      },
+      {
+        "to": "buenos_aires",
+        "mode": "sea",
+        "sterling": 60,
+        "local": 600
+      },
+      {
+        "to": "rio_de_janeiro",
+        "mode": "air",
+        "sterling": 100,
+        "local": 1000
+      }
+    ]
+  },
+  "christmas_island": {
+    "name": "Christmas Island (Pacific Ocean)",
+    "currency": "GBP",
+    "routes": [
+      {
+        "to": "tokyo",
+        "mode": "sea",
+        "sterling": 50,
+        "local": 50
+      },
+      {
+        "to": "sydney",
+        "mode": "sea",
+        "sterling": 50,
+        "local": 50
+      }
+    ]
+  },
+  "falkland_islands": {
+    "name": "Falkland Islands",
+    "currency": "GBP",
+    "routes": [
+      {
+        "to": "buenos_aires",
+        "mode": "sea",
+        "sterling": 20,
+        "local": 20
+      },
+      {
+        "to": "san_francisco",
+        "mode": "sea",
+        "sterling": 130,
+        "local": 130
+      },
+      {
+        "to": "rio_de_janeiro",
+        "mode": "rail_sea",
+        "sterling": 80,
+        "local": 80
+      }
+    ]
+  },
+  "heard_island": {
+    "name": "Heard Island",
+    "currency": "GBP",
+    "routes": [
+      {
+        "to": "bombay",
+        "mode": "sea",
+        "sterling": 100,
+        "local": 100
+      },
+      {
+        "to": "cape_town",
+        "mode": "sea",
+        "sterling": 130,
+        "local": 130
+      },
+      {
+        "to": "sydney",
+        "mode": "sea",
+        "sterling": 70,
+        "local": 70
+      },
+      {
+        "to": "tokyo",
+        "mode": "sea",
+        "sterling": 120,
+        "local": 120
+      }
+    ]
+  },
+  "hong_kong": {
+    "name": "Hong Kong",
+    "currency": "HKD",
+    "routes": [
+      {
+        "to": "bombay",
+        "mode": "air",
+        "sterling": 60,
+        "local": 900
+      },
+      {
+        "to": "tokyo",
+        "mode": "sea",
+        "sterling": 20,
+        "local": 300
+      },
+      {
+        "to": "moscow",
+        "mode": "air",
+        "sterling": 150,
+        "local": 2250
+      },
+      {
+        "to": "moscow",
+        "mode": "rail",
+        "sterling": 100,
+        "local": 1500
+      }
+    ]
+  },
+  "honolulu": {
+    "name": "Honolulu",
+    "currency": "USD",
+    "routes": [
+      {
+        "to": "san_francisco",
+        "mode": "sea",
+        "sterling": 40,
+        "local": 100
+      },
+      {
+        "to": "tokyo",
+        "mode": "sea",
+        "sterling": 40,
+        "local": 100
+      }
+    ]
+  },
+  "la_paz": {
+    "name": "La Paz (S. America)",
+    "currency": "ARS",
+    "routes": [
+      {
+        "to": "rio_de_janeiro",
+        "mode": "rail",
+        "sterling": 20,
+        "local": 1000
+      },
+      {
+        "to": "buenos_aires",
+        "mode": "rail_sea",
+        "sterling": 70,
+        "local": 3500
+      },
+      {
+        "to": "san_francisco",
+        "mode": "rail_sea",
+        "sterling": 100,
+        "local": 5000
+      }
+    ]
+  },
+  "london": {
+    "name": "London",
+    "currency": "GBP",
+    "routes": [
+      {
+        "to": "paris",
+        "mode": "air",
+        "sterling": 20,
+        "local": 20
+      },
+      {
+        "to": "new_york",
+        "mode": "air",
+        "sterling": 100,
+        "local": 100
+      },
+      {
+        "to": "new_york",
+        "mode": "sea",
+        "sterling": 50,
+        "local": 50
+      },
+      {
+        "to": "casablanca",
+        "mode": "sea",
+        "sterling": 30,
+        "local": 30
+      },
+      {
+        "to": "moscow",
+        "mode": "rail_sea",
+        "sterling": 70,
+        "local": 70
+      },
+      {
+        "to": "berlin",
+        "mode": "air",
+        "sterling": 40,
+        "local": 40
+      }
+    ]
+  },
+  "los_angeles": {
+    "name": "Los Angeles",
+    "currency": "USD",
+    "routes": [
+      {
+        "to": "tokyo",
+        "mode": "air",
+        "sterling": 120,
+        "local": 300
+      },
+      {
+        "to": "san_francisco",
+        "mode": "road",
+        "sterling": 10,
+        "local": 25
+      },
+      {
+        "to": "mexico_city",
+        "mode": "road",
+        "sterling": 30,
+        "local": 75
+      },
+      {
+        "to": "new_york",
+        "mode": "air",
+        "sterling": 80,
+        "local": 200
+      }
+    ]
+  },
+  "madagascar": {
+    "name": "Madagascar",
+    "currency": "FRF",
+    "routes": [
+      {
+        "to": "bombay",
+        "mode": "sea",
+        "sterling": 40,
+        "local": 400
+      },
+      {
+        "to": "cape_town",
+        "mode": "sea",
+        "sterling": 10,
+        "local": 100
+      }
+    ]
+  },
+  "mexico_city": {
+    "name": "Mexico City",
+    "currency": "ARS",
+    "routes": [
+      {
+        "to": "new_york",
+        "mode": "air",
+        "sterling": 50,
+        "local": 2500
+      },
+      {
+        "to": "rio_de_janeiro",
+        "mode": "air",
+        "sterling": 100,
+        "local": 5000
+      },
+      {
+        "to": "buenos_aires",
+        "mode": "air",
+        "sterling": 100,
+        "local": 5000
+      },
+      {
+        "to": "los_angeles",
+        "mode": "road",
+        "sterling": 30,
+        "local": 1500
+      }
+    ]
+  },
+  "mombasa": {
+    "name": "Mombasa (E. Africa)",
+    "currency": "GBP",
+    "routes": [
+      {
+        "to": "cairo",
+        "mode": "rail",
+        "sterling": 20,
+        "local": 20
+      },
+      {
+        "to": "cape_town",
+        "mode": "road",
+        "sterling": 30,
+        "local": 30
+      }
+    ]
+  },
+  "moscow": {
+    "name": "Moscow",
+    "currency": "RUB",
+    "routes": [
+      {
+        "to": "hong_kong",
+        "mode": "rail",
+        "sterling": 100,
+        "local": 250
+      },
+      {
+        "to": "hong_kong",
+        "mode": "air",
+        "sterling": 150,
+        "local": 375
+      },
+      {
+        "to": "bombay",
+        "mode": "air",
+        "sterling": 80,
+        "local": 200
+      },
+      {
+        "to": "berlin",
+        "mode": "air",
+        "sterling": 70,
+        "local": 175
+      },
+      {
+        "to": "berlin",
+        "mode": "rail",
+        "sterling": 30,
+        "local": 75
+      },
+      {
+        "to": "berlin",
+        "mode": "road",
+        "sterling": 40,
+        "local": 100
+      },
+      {
+        "to": "london",
+        "mode": "rail_sea",
+        "sterling": 70,
+        "local": 175
+      }
+    ]
+  },
+  "new_york": {
+    "name": "New York",
+    "currency": "USD",
+    "routes": [
+      {
+        "to": "los_angeles",
+        "mode": "air",
+        "sterling": 80,
+        "local": 200
+      },
+      {
+        "to": "san_francisco",
+        "mode": "road",
+        "sterling": 50,
+        "local": 125
+      },
+      {
+        "to": "san_francisco",
+        "mode": "rail",
+        "sterling": 30,
+        "local": 75
+      },
+      {
+        "to": "london",
+        "mode": "air",
+        "sterling": 100,
+        "local": 250
+      },
+      {
+        "to": "london",
+        "mode": "sea",
+        "sterling": 50,
+        "local": 125
+      },
+      {
+        "to": "mexico_city",
+        "mode": "air",
+        "sterling": 50,
+        "local": 125
+      },
+      {
+        "to": "rio_de_janeiro",
+        "mode": "air",
+        "sterling": 120,
+        "local": 300
+      },
+      {
+        "to": "rio_de_janeiro",
+        "mode": "sea",
+        "sterling": 70,
+        "local": 175
+      }
+    ]
+  },
+  "paris": {
+    "name": "Paris",
+    "currency": "FRF",
+    "routes": [
+      {
+        "to": "berlin",
+        "mode": "road",
+        "sterling": 10,
+        "local": 100
+      },
+      {
+        "to": "berlin",
+        "mode": "air",
+        "sterling": 40,
+        "local": 400
+      },
+      {
+        "to": "london",
+        "mode": "air",
+        "sterling": 20,
+        "local": 200
+      },
+      {
+        "to": "rome",
+        "mode": "air",
+        "sterling": 30,
+        "local": 300
+      }
+    ]
+  },
+  "perth": {
+    "name": "Perth (Australia)",
+    "currency": "GBP",
+    "routes": [
+      {
+        "to": "cape_town",
+        "mode": "sea",
+        "sterling": 80,
+        "local": 80
+      },
+      {
+        "to": "sydney",
+        "mode": "rail",
+        "sterling": 20,
+        "local": 20
+      },
+      {
+        "to": "sydney",
+        "mode": "road",
+        "sterling": 30,
+        "local": 30
+      },
+      {
+        "to": "sydney",
+        "mode": "sea",
+        "sterling": 30,
+        "local": 30
+      },
+      {
+        "to": "bombay",
+        "mode": "sea",
+        "sterling": 50,
+        "local": 50
+      },
+      {
+        "to": "tokyo",
+        "mode": "sea",
+        "sterling": 70,
+        "local": 70
+      }
+    ]
+  },
+  "rio_de_janeiro": {
+    "name": "Rio de Janeiro",
+    "currency": "ARS",
+    "routes": [
+      {
+        "to": "buenos_aires",
+        "mode": "road",
+        "sterling": 30,
+        "local": 1500
+      },
+      {
+        "to": "buenos_aires",
+        "mode": "sea",
+        "sterling": 10,
+        "local": 500
+      },
+      {
+        "to": "mexico_city",
+        "mode": "air",
+        "sterling": 100,
+        "local": 5000
+      },
+      {
+        "to": "new_york",
+        "mode": "air",
+        "sterling": 120,
+        "local": 6000
+      },
+      {
+        "to": "new_york",
+        "mode": "sea",
+        "sterling": 70,
+        "local": 3500
+      },
+      {
+        "to": "casablanca",
+        "mode": "air",
+        "sterling": 100,
+        "local": 5000
+      },
+      {
+        "to": "san_francisco",
+        "mode": "rail_sea",
+        "sterling": 110,
+        "local": 5500
+      }
+    ]
+  },
+  "rome": {
+    "name": "Rome",
+    "currency": "ITL",
+    "routes": [
+      {
+        "to": "paris",
+        "mode": "air",
+        "sterling": 30,
+        "local": 30000
+      },
+      {
+        "to": "bombay",
+        "mode": "air",
+        "sterling": 80,
+        "local": 80000
+      },
+      {
+        "to": "cairo",
+        "mode": "air",
+        "sterling": 30,
+        "local": 30000
+      },
+      {
+        "to": "berlin",
+        "mode": "road",
+        "sterling": 20,
+        "local": 20000
+      },
+      {
+        "to": "berlin",
+        "mode": "air",
+        "sterling": 50,
+        "local": 50000
+      }
+    ]
+  },
+  "san_francisco": {
+    "name": "San Francisco",
+    "currency": "USD",
+    "routes": [
+      {
+        "to": "buenos_aires",
+        "mode": "sea",
+        "sterling": 150,
+        "local": 375
+      },
+      {
+        "to": "tokyo",
+        "mode": "sea",
+        "sterling": 70,
+        "local": 175
+      },
+      {
+        "to": "los_angeles",
+        "mode": "road",
+        "sterling": 10,
+        "local": 25
+      },
+      {
+        "to": "new_york",
+        "mode": "road",
+        "sterling": 50,
+        "local": 125
+      },
+      {
+        "to": "new_york",
+        "mode": "rail",
+        "sterling": 30,
+        "local": 75
+      },
+      {
+        "to": "rio_de_janeiro",
+        "mode": "rail_sea",
+        "sterling": 110,
+        "local": 275
+      }
+    ]
+  },
+  "sydney": {
+    "name": "Sydney",
+    "currency": "GBP",
+    "routes": [
+      {
+        "to": "tokyo",
+        "mode": "air",
+        "sterling": 100,
+        "local": 100
+      },
+      {
+        "to": "tokyo",
+        "mode": "sea",
+        "sterling": 50,
+        "local": 50
+      },
+      {
+        "to": "cape_town",
+        "mode": "air",
+        "sterling": 150,
+        "local": 150
+      },
+      {
+        "to": "cape_town",
+        "mode": "sea",
+        "sterling": 120,
+        "local": 120
+      },
+      {
+        "to": "bombay",
+        "mode": "sea",
+        "sterling": 80,
+        "local": 80
+      },
+      {
+        "to": "bombay",
+        "mode": "air",
+        "sterling": 150,
+        "local": 150
+      },
+      {
+        "to": "bombay",
+        "mode": "rail_sea",
+        "sterling": 70,
+        "local": 70
+      }
+    ]
+  },
+  "tokyo": {
+    "name": "Tokyo",
+    "currency": "JPY",
+    "routes": [
+      {
+        "to": "los_angeles",
+        "mode": "air",
+        "sterling": 120,
+        "local": 120000
+      },
+      {
+        "to": "san_francisco",
+        "mode": "sea",
+        "sterling": 70,
+        "local": 70000
+      },
+      {
+        "to": "sydney",
+        "mode": "air",
+        "sterling": 100,
+        "local": 100000
+      },
+      {
+        "to": "sydney",
+        "mode": "sea",
+        "sterling": 50,
+        "local": 50000
+      },
+      {
+        "to": "bombay",
+        "mode": "sea",
+        "sterling": 100,
+        "local": 100000
+      },
+      {
+        "to": "hong_kong",
+        "mode": "sea",
+        "sterling": 20,
+        "local": 20000
+      },
+      {
+        "to": "cape_town",
+        "mode": "sea",
+        "sterling": 150,
+        "local": 150000
+      }
+    ]
+  },
+  "vladivostok": {
+    "name": "Vladivostok (U.S.S.R.)",
+    "currency": "RUB",
+    "routes": [
+      {
+        "to": "moscow",
+        "mode": "rail",
+        "sterling": 90,
+        "local": 225
+      },
+      {
+        "to": "hong_kong",
+        "mode": "rail",
+        "sterling": 90,
+        "local": 225
+      }
+    ]
+  },
+  "wellington": {
+    "name": "Wellington (New Zealand)",
+    "currency": "GBP",
+    "routes": [
+      {
+        "to": "sydney",
+        "mode": "sea",
+        "sterling": 30,
+        "local": 30
+      }
+    ]
+  }
+}

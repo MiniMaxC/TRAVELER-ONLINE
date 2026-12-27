@@ -1,0 +1,75 @@
+{
+  "baseCurrency": "GBP",
+  "souvenirCostSterling": 60,
+  "souvenirsPerPrincipalCity": 2,
+  "pawnValueSterling": 30,
+  "pawnCommissionSterling": 10,
+  "pawnRedeemSterling": 40,
+  "startingMoneySterling": 400,
+  "travellersChequeValueSterling": 200,
+  "hotelBillPenaltySterling": 100,
+  "customsDutyPenaltySterling": 100,
+  "currencySpeculationBonusSterling": 100,
+  "suggestedSouvenirsToWin": {
+    "2": 6,
+    "4": 4,
+    "6": 3
+  },
+  "currencies": {
+    "GBP": {
+      "name": "Sterling",
+      "ratePerSterling": 1,
+      "boardColor": "#c95b52"
+    },
+    "USD": {
+      "name": "Dollars",
+      "ratePerSterling": 2.5,
+      "boardColor": "striped-red-white"
+    },
+    "RUB": {
+      "name": "Roubles",
+      "ratePerSterling": 2.5,
+      "boardColor": "#d97a41"
+    },
+    "FRF": {
+      "name": "Francs",
+      "ratePerSterling": 10,
+      "boardColor": "#5c9e64"
+    },
+    "DEM": {
+      "name": "Marks",
+      "ratePerSterling": 10,
+      "boardColor": "#6d7d96"
+    },
+    "INR": {
+      "name": "Rupees",
+      "ratePerSterling": 10,
+      "boardColor": "#db9ca3"
+    },
+    "HKD": {
+      "name": "H.K. Dollars",
+      "ratePerSterling": 15,
+      "boardColor": "#9cc478"
+    },
+    "ARS": {
+      "name": "Pesos",
+      "ratePerSterling": 50,
+      "boardColor": "#e3d159"
+    },
+    "EGP": {
+      "name": "Piastres",
+      "ratePerSterling": 100,
+      "boardColor": "#ede9dc"
+    },
+    "ITL": {
+      "name": "Lire",
+      "ratePerSterling": 1000,
+      "boardColor": "#6a528a"
+    },
+    "JPY": {
+      "name": "Japanese Yen",
+      "ratePerSterling": 1000,
+      "boardColor": "#a84c82"
+    }
+  }
+}

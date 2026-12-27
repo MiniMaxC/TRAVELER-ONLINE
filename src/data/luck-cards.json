@@ -1,0 +1,134 @@
+{
+  "_note": "Playable starter Luck deck modeled on Travel Go rules. Replace entries with exact wording and quantities from your physical deck when ready.",
+  "cards": [
+    {
+      "id": "luck_advance_1",
+      "title": "Express Connection (+1)",
+      "text": "Advance 1 space on the perimeter or along your current travel route. May be held and used before, after, or instead of a dice roll.",
+      "quantity": 4,
+      "holdable": true,
+      "usableIn": [
+        "perimeter",
+        "transit"
+      ],
+      "effect": {
+        "type": "ADVANCE_SPACES",
+        "spaces": 1
+      }
+    },
+    {
+      "id": "luck_advance_2",
+      "title": "Favourable Winds (+2)",
+      "text": "Advance 2 spaces on the perimeter or along your current travel route. May be held and used before, after, or instead of a dice roll.",
+      "quantity": 4,
+      "holdable": true,
+      "usableIn": [
+        "perimeter",
+        "transit"
+      ],
+      "effect": {
+        "type": "ADVANCE_SPACES",
+        "spaces": 2
+      }
+    },
+    {
+      "id": "luck_advance_3",
+      "title": "Priority Passage (+3)",
+      "text": "Advance 3 spaces on the perimeter or along your current travel route. May be held and used before, after, or instead of a dice roll.",
+      "quantity": 3,
+      "holdable": true,
+      "usableIn": [
+        "perimeter",
+        "transit"
+      ],
+      "effect": {
+        "type": "ADVANCE_SPACES",
+        "spaces": 3
+      }
+    },
+    {
+      "id": "luck_free_air",
+      "title": "Complimentary British Airways Pass",
+      "text": "Entitles you to one FREE Air ticket from your current city without landing on a ticket office. Declare before throwing the dice.",
+      "quantity": 2,
+      "holdable": true,
+      "usableIn": [
+        "city"
+      ],
+      "effect": {
+        "type": "FREE_TICKET",
+        "modes": [
+          "air"
+        ]
+      }
+    },
+    {
+      "id": "luck_free_sea",
+      "title": "Complimentary Shipping Pass",
+      "text": "Entitles you to one FREE Sea or Rail/Sea ticket from your current city without landing on a ticket office. Declare before throwing the dice.",
+      "quantity": 2,
+      "holdable": true,
+      "usableIn": [
+        "city"
+      ],
+      "effect": {
+        "type": "FREE_TICKET",
+        "modes": [
+          "sea",
+          "rail_sea"
+        ]
+      }
+    },
+    {
+      "id": "luck_free_rail",
+      "title": "Complimentary Rail Pass",
+      "text": "Entitles you to one FREE Rail or Rail/Sea ticket from your current city without landing on a ticket office. Declare before throwing the dice.",
+      "quantity": 2,
+      "holdable": true,
+      "usableIn": [
+        "city"
+      ],
+      "effect": {
+        "type": "FREE_TICKET",
+        "modes": [
+          "rail",
+          "rail_sea"
+        ]
+      }
+    },
+    {
+      "id": "luck_free_any",
+      "title": "Thomas Cook VIP Voucher",
+      "text": "Entitles you to one FREE ticket on ANY available route from your current city without landing on a ticket office. Declare before throwing the dice.",
+      "quantity": 1,
+      "holdable": true,
+      "usableIn": [
+        "city"
+      ],
+      "effect": {
+        "type": "FREE_TICKET",
+        "modes": [
+          "air",
+          "sea",
+          "rail",
+          "road",
+          "rail_sea"
+        ]
+      }
+    },
+    {
+      "id": "luck_dividend_50",
+      "title": "Travel Dividend (\u00a350)",
+      "text": "Favourable exchange bonus! Collect \u00a350 Sterling equivalent in your current local currency immediately.",
+      "quantity": 2,
+      "holdable": false,
+      "usableIn": [
+        "perimeter"
+      ],
+      "effect": {
+        "type": "RECEIVE_MONEY",
+        "sterlingAmount": 50
+      }
+    }
+  ]
+}

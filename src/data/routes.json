@@ -1,0 +1,1141 @@
+[
+  {
+    "id": "london__paris__air",
+    "from": "london",
+    "to": "paris",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [],
+    "steps": 1,
+    "verified": true,
+    "note": "Rulebook example: requires roll of 1."
+  },
+  {
+    "id": "london__berlin__air",
+    "from": "london",
+    "to": "berlin",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R"
+    ],
+    "steps": 3,
+    "verified": true
+  },
+  {
+    "id": "london__casablanca__sea",
+    "from": "london",
+    "to": "casablanca",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W"
+    ],
+    "steps": 3,
+    "verified": true
+  },
+  {
+    "id": "london__archangel__sea",
+    "from": "london",
+    "to": "archangel",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+    ],
+    "steps": 7,
+    "verified": true
+  },
+  {
+    "id": "paris__berlin__air",
+    "from": "paris",
+    "to": "berlin",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [],
+    "steps": 1,
+    "verified": true
+  },
+  {
+    "id": "paris__berlin__road",
+    "from": "paris",
+    "to": "berlin",
+    "mode": "road",
+    "bidirectional": true,
+    "markers": [],
+    "steps": 1,
+    "verified": true
+  },
+  {
+    "id": "paris__rome__air",
+    "from": "paris",
+    "to": "rome",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [],
+    "steps": 1,
+    "verified": true
+  },
+  {
+    "id": "berlin__rome__air",
+    "from": "berlin",
+    "to": "rome",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R"
+    ],
+    "steps": 2,
+    "verified": true
+  },
+  {
+    "id": "berlin__rome__road",
+    "from": "berlin",
+    "to": "rome",
+    "mode": "road",
+    "bidirectional": true,
+    "markers": [
+      "R"
+    ],
+    "steps": 2,
+    "verified": true
+  },
+  {
+    "id": "berlin__moscow__air",
+    "from": "berlin",
+    "to": "moscow",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R"
+    ],
+    "steps": 3,
+    "verified": true
+  },
+  {
+    "id": "berlin__moscow__road",
+    "from": "berlin",
+    "to": "moscow",
+    "mode": "road",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W"
+    ],
+    "steps": 3,
+    "verified": true
+  },
+  {
+    "id": "berlin__moscow__rail",
+    "from": "berlin",
+    "to": "moscow",
+    "mode": "rail",
+    "bidirectional": true,
+    "markers": [
+      "W"
+    ],
+    "steps": 2,
+    "verified": true
+  },
+  {
+    "id": "moscow__archangel__rail",
+    "from": "moscow",
+    "to": "archangel",
+    "mode": "rail",
+    "bidirectional": true,
+    "markers": [
+      "R"
+    ],
+    "steps": 2,
+    "verified": true
+  },
+  {
+    "id": "london__moscow__rail_sea",
+    "from": "london",
+    "to": "moscow",
+    "mode": "rail_sea",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "R"
+    ],
+    "steps": 8,
+    "verified": true,
+    "via": [
+      "archangel"
+    ],
+    "note": "Combined ticket: Sea (London->Archangel) + Rail (Archangel->Moscow). Note Archangel node between segments."
+  },
+  {
+    "id": "moscow__vladivostok__rail",
+    "from": "moscow",
+    "to": "vladivostok",
+    "mode": "rail",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W",
+      "W",
+      "R"
+    ],
+    "steps": 6,
+    "verified": true,
+    "sharedPrefix": {
+      "groupId": "trans_siberian_east",
+      "sharedMarkersFromOrigin": 3
+    },
+    "note": "Shares first 3 markers (W-R-W) with Moscow-Hong Kong rail before branching."
+  },
+  {
+    "id": "moscow__hong_kong__rail",
+    "from": "moscow",
+    "to": "hong_kong",
+    "mode": "rail",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W",
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 7,
+    "verified": true,
+    "sharedPrefix": {
+      "groupId": "trans_siberian_east",
+      "sharedMarkersFromOrigin": 3
+    },
+    "note": "Shares first 3 markers (W-R-W) with Moscow-Vladivostok rail before branching."
+  },
+  {
+    "id": "moscow__hong_kong__air",
+    "from": "moscow",
+    "to": "hong_kong",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 5,
+    "verified": true
+  },
+  {
+    "id": "moscow__bombay__air",
+    "from": "moscow",
+    "to": "bombay",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W",
+      "R"
+    ],
+    "steps": 5,
+    "verified": true
+  },
+  {
+    "id": "rome__cairo__air",
+    "from": "rome",
+    "to": "cairo",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "W"
+    ],
+    "steps": 2,
+    "verified": true
+  },
+  {
+    "id": "rome__bombay__air",
+    "from": "rome",
+    "to": "bombay",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W",
+      "R"
+    ],
+    "steps": 5,
+    "verified": true,
+    "note": "Rulebook example: requires roll(s) totaling 5."
+  },
+  {
+    "id": "cairo__casablanca__road",
+    "from": "cairo",
+    "to": "casablanca",
+    "mode": "road",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 4,
+    "verified": true
+  },
+  {
+    "id": "cairo__bombay__air",
+    "from": "cairo",
+    "to": "bombay",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W"
+    ],
+    "steps": 3,
+    "verified": false,
+    "note": "Verify 2 vs 3 dots around Red Sea/Arabian peninsula against physical board."
+  },
+  {
+    "id": "cairo__bombay__sea",
+    "from": "cairo",
+    "to": "bombay",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 4,
+    "verified": true
+  },
+  {
+    "id": "cairo__cape_town__air",
+    "from": "cairo",
+    "to": "cape_town",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 4,
+    "verified": true
+  },
+  {
+    "id": "cairo__cape_town__road",
+    "from": "cairo",
+    "to": "cape_town",
+    "mode": "road",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W",
+      "W",
+      "W"
+    ],
+    "steps": 6,
+    "verified": true,
+    "sharedPrefix": {
+      "groupId": "africa_south_road",
+      "sharedMarkersFromOrigin": 3
+    },
+    "note": "Merges with Casablanca-Cape Town road; confirm exact junction marker color on board."
+  },
+  {
+    "id": "casablanca__cape_town__road",
+    "from": "casablanca",
+    "to": "cape_town",
+    "mode": "road",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W",
+      "W",
+      "W"
+    ],
+    "steps": 6,
+    "verified": true,
+    "sharedPrefix": {
+      "groupId": "africa_south_road",
+      "sharedMarkersFromOrigin": 3
+    },
+    "note": "Merges with Cairo-Cape Town road; confirm exact junction marker color on board."
+  },
+  {
+    "id": "cairo__mombasa__rail",
+    "from": "cairo",
+    "to": "mombasa",
+    "mode": "rail",
+    "bidirectional": true,
+    "markers": [
+      "W"
+    ],
+    "steps": 2,
+    "verified": true
+  },
+  {
+    "id": "mombasa__cape_town__road",
+    "from": "mombasa",
+    "to": "cape_town",
+    "mode": "road",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W"
+    ],
+    "steps": 3,
+    "verified": true
+  },
+  {
+    "id": "cape_town__madagascar__sea",
+    "from": "cape_town",
+    "to": "madagascar",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W"
+    ],
+    "steps": 2,
+    "verified": true
+  },
+  {
+    "id": "madagascar__bombay__sea",
+    "from": "madagascar",
+    "to": "bombay",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W",
+      "R"
+    ],
+    "steps": 5,
+    "verified": true
+  },
+  {
+    "id": "cape_town__ascension_island__sea",
+    "from": "cape_town",
+    "to": "ascension_island",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R"
+    ],
+    "steps": 3,
+    "verified": true
+  },
+  {
+    "id": "ascension_island__casablanca__sea",
+    "from": "ascension_island",
+    "to": "casablanca",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 4,
+    "verified": true
+  },
+  {
+    "id": "cape_town__casablanca__sea",
+    "from": "cape_town",
+    "to": "casablanca",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 6,
+    "verified": false,
+    "note": "Verify whether direct Cape Town-Casablanca sea bypasses or shares segment with Ascension Island."
+  },
+  {
+    "id": "san_francisco__los_angeles__road",
+    "from": "san_francisco",
+    "to": "los_angeles",
+    "mode": "road",
+    "bidirectional": true,
+    "markers": [],
+    "steps": 1,
+    "verified": true
+  },
+  {
+    "id": "los_angeles__mexico_city__road",
+    "from": "los_angeles",
+    "to": "mexico_city",
+    "mode": "road",
+    "bidirectional": true,
+    "markers": [],
+    "steps": 1,
+    "verified": true
+  },
+  {
+    "id": "san_francisco__new_york__road",
+    "from": "san_francisco",
+    "to": "new_york",
+    "mode": "road",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W",
+      "W",
+      "R"
+    ],
+    "steps": 5,
+    "verified": true
+  },
+  {
+    "id": "san_francisco__new_york__rail",
+    "from": "san_francisco",
+    "to": "new_york",
+    "mode": "rail",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 4,
+    "verified": true
+  },
+  {
+    "id": "los_angeles__new_york__air",
+    "from": "los_angeles",
+    "to": "new_york",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "R"
+    ],
+    "steps": 4,
+    "verified": true
+  },
+  {
+    "id": "mexico_city__new_york__air",
+    "from": "mexico_city",
+    "to": "new_york",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R"
+    ],
+    "steps": 2,
+    "verified": true
+  },
+  {
+    "id": "mexico_city__bahamas__air",
+    "from": "mexico_city",
+    "to": "bahamas",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R"
+    ],
+    "steps": 2,
+    "verified": true
+  },
+  {
+    "id": "new_york__bahamas__sea",
+    "from": "new_york",
+    "to": "bahamas",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R"
+    ],
+    "steps": 3,
+    "verified": true
+  },
+  {
+    "id": "new_york__london__air",
+    "from": "new_york",
+    "to": "london",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W",
+      "R"
+    ],
+    "steps": 4,
+    "verified": true
+  },
+  {
+    "id": "new_york__london__sea",
+    "from": "new_york",
+    "to": "london",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W",
+      "R",
+      "W",
+      "R"
+    ],
+    "steps": 6,
+    "verified": true
+  },
+  {
+    "id": "mexico_city__rio_de_janeiro__air",
+    "from": "mexico_city",
+    "to": "rio_de_janeiro",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "R",
+      "W",
+      "W",
+      "R"
+    ],
+    "steps": 6,
+    "verified": true,
+    "sharedPrefix": {
+      "groupId": "latam_air_south",
+      "sharedMarkersFromOrigin": 3
+    },
+    "note": "Shares first 3 markers (R-R-W) with Mexico City-Buenos Aires air before branching."
+  },
+  {
+    "id": "mexico_city__buenos_aires__air",
+    "from": "mexico_city",
+    "to": "buenos_aires",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "R",
+      "W",
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 7,
+    "verified": true,
+    "sharedPrefix": {
+      "groupId": "latam_air_south",
+      "sharedMarkersFromOrigin": 3
+    },
+    "note": "Shares first 3 markers (R-R-W) with Mexico City-Rio de Janeiro air before branching."
+  },
+  {
+    "id": "new_york__rio_de_janeiro__air",
+    "from": "new_york",
+    "to": "rio_de_janeiro",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W",
+      "W",
+      "R"
+    ],
+    "steps": 5,
+    "verified": true
+  },
+  {
+    "id": "bahamas__rio_de_janeiro__sea",
+    "from": "bahamas",
+    "to": "rio_de_janeiro",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "W",
+      "R",
+      "W",
+      "R"
+    ],
+    "steps": 6,
+    "verified": false,
+    "note": "Confirm exact dot count on physical board across the center fold."
+  },
+  {
+    "id": "rio_de_janeiro__casablanca__air",
+    "from": "rio_de_janeiro",
+    "to": "casablanca",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W",
+      "W",
+      "R"
+    ],
+    "steps": 5,
+    "verified": true
+  },
+  {
+    "id": "rio_de_janeiro__la_paz__rail",
+    "from": "rio_de_janeiro",
+    "to": "la_paz",
+    "mode": "rail",
+    "bidirectional": true,
+    "markers": [],
+    "steps": 1,
+    "verified": true
+  },
+  {
+    "id": "la_paz__arica__rail",
+    "from": "la_paz",
+    "to": "arica",
+    "mode": "rail",
+    "bidirectional": true,
+    "markers": [],
+    "steps": 1,
+    "verified": true
+  },
+  {
+    "id": "rio_de_janeiro__buenos_aires__road",
+    "from": "rio_de_janeiro",
+    "to": "buenos_aires",
+    "mode": "road",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W"
+    ],
+    "steps": 3,
+    "verified": true,
+    "note": "From Rio->Buenos Aires: R then W (corrected after close-up check)."
+  },
+  {
+    "id": "rio_de_janeiro__buenos_aires__sea",
+    "from": "rio_de_janeiro",
+    "to": "buenos_aires",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W"
+    ],
+    "steps": 3,
+    "verified": true
+  },
+  {
+    "id": "buenos_aires__falkland_islands__sea",
+    "from": "buenos_aires",
+    "to": "falkland_islands",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W"
+    ],
+    "steps": 2,
+    "verified": true
+  },
+  {
+    "id": "buenos_aires__cape_town__air",
+    "from": "buenos_aires",
+    "to": "cape_town",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "W",
+      "R",
+      "W",
+      "R"
+    ],
+    "steps": 6,
+    "verified": true
+  },
+  {
+    "id": "buenos_aires__cape_town__sea",
+    "from": "buenos_aires",
+    "to": "cape_town",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 6,
+    "verified": true
+  },
+  {
+    "id": "san_francisco__arica__sea",
+    "from": "san_francisco",
+    "to": "arica",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "W",
+      "R",
+      "W",
+      "W",
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 9,
+    "verified": true
+  },
+  {
+    "id": "san_francisco__rio_de_janeiro__rail_sea",
+    "from": "san_francisco",
+    "to": "rio_de_janeiro",
+    "mode": "rail_sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "W",
+      "R",
+      "W",
+      "W",
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 9,
+    "verified": false,
+    "via": [
+      "arica",
+      "la_paz"
+    ],
+    "note": "Combined ticket: Sea (SF->Arica) + Rail (Arica->La Paz->Rio); verify intermediate city step counting."
+  },
+  {
+    "id": "bombay__hong_kong__air",
+    "from": "bombay",
+    "to": "hong_kong",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W"
+    ],
+    "steps": 3,
+    "verified": true
+  },
+  {
+    "id": "hong_kong__tokyo__sea",
+    "from": "hong_kong",
+    "to": "tokyo",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R"
+    ],
+    "steps": 3,
+    "verified": true
+  },
+  {
+    "id": "bombay__sydney__air",
+    "from": "bombay",
+    "to": "sydney",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W",
+      "R",
+      "R",
+      "W",
+      "W",
+      "W"
+    ],
+    "steps": 8,
+    "verified": false,
+    "note": "Verify exact W/R sequence across the hinge seam near Indonesia/Queensland."
+  },
+  {
+    "id": "bombay__perth__sea",
+    "from": "bombay",
+    "to": "perth",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 4,
+    "verified": true,
+    "note": "Branches at W marker north of Perth toward Tokyo."
+  },
+  {
+    "id": "bombay__sydney__rail_sea",
+    "from": "bombay",
+    "to": "sydney",
+    "mode": "rail_sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W",
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 7,
+    "verified": false,
+    "via": [
+      "perth"
+    ],
+    "note": "Combined ticket: Sea (Bombay->Perth) + Rail (Perth->Sydney)."
+  },
+  {
+    "id": "perth__sydney__rail",
+    "from": "perth",
+    "to": "sydney",
+    "mode": "rail",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 4,
+    "verified": true
+  },
+  {
+    "id": "perth__sydney__sea",
+    "from": "perth",
+    "to": "sydney",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 5,
+    "verified": true
+  },
+  {
+    "id": "perth__sydney__road",
+    "from": "perth",
+    "to": "sydney",
+    "mode": "road",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "W",
+      "R"
+    ],
+    "steps": 4,
+    "verified": false,
+    "note": "Verify exact marker count on the winding Outback road track."
+  },
+  {
+    "id": "sydney__wellington__sea",
+    "from": "sydney",
+    "to": "wellington",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W"
+    ],
+    "steps": 2,
+    "verified": true
+  },
+  {
+    "id": "sydney__tokyo__air",
+    "from": "sydney",
+    "to": "tokyo",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W",
+      "R",
+      "W",
+      "R"
+    ],
+    "steps": 6,
+    "verified": true
+  },
+  {
+    "id": "sydney__christmas_island__sea",
+    "from": "sydney",
+    "to": "christmas_island",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R"
+    ],
+    "steps": 3,
+    "verified": true
+  },
+  {
+    "id": "christmas_island__tokyo__sea",
+    "from": "christmas_island",
+    "to": "tokyo",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "W",
+      "R"
+    ],
+    "steps": 4,
+    "verified": true
+  },
+  {
+    "id": "sydney__heard_island__sea",
+    "from": "sydney",
+    "to": "heard_island",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 5,
+    "verified": true
+  },
+  {
+    "id": "cape_town__sydney__air",
+    "from": "cape_town",
+    "to": "sydney",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W",
+      "W",
+      "R",
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 8,
+    "verified": false,
+    "note": "Passes near Perth; verify whether there is a R dot immediately east of Cape Town across the fold."
+  },
+  {
+    "id": "cape_town__perth__sea",
+    "from": "cape_town",
+    "to": "perth",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "W",
+      "W",
+      "R",
+      "W",
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 9,
+    "verified": true
+  },
+  {
+    "id": "cape_town__tokyo__sea",
+    "from": "cape_town",
+    "to": "tokyo",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W",
+      "R",
+      "W",
+      "R"
+    ],
+    "steps": 7,
+    "verified": false,
+    "note": "TODO: verify full ocean crossing dot sequence on the physical board."
+  },
+  {
+    "id": "tokyo__los_angeles__air",
+    "from": "tokyo",
+    "to": "los_angeles",
+    "mode": "air",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "R",
+      "W"
+    ],
+    "steps": 4,
+    "verified": true,
+    "note": "Wraps across right/left map edge."
+  },
+  {
+    "id": "tokyo__honolulu__sea",
+    "from": "tokyo",
+    "to": "honolulu",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W"
+    ],
+    "steps": 2,
+    "verified": true
+  },
+  {
+    "id": "honolulu__san_francisco__sea",
+    "from": "honolulu",
+    "to": "san_francisco",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "R",
+      "W"
+    ],
+    "steps": 3,
+    "verified": true,
+    "note": "Wraps across right/left map edge."
+  },
+  {
+    "id": "tokyo__san_francisco__sea",
+    "from": "tokyo",
+    "to": "san_francisco",
+    "mode": "sea",
+    "bidirectional": true,
+    "markers": [
+      "W",
+      "R",
+      "W"
+    ],
+    "steps": 4,
+    "verified": true,
+    "via": [
+      "honolulu"
+    ],
+    "note": "Direct sea route passes through Honolulu (2 steps + 3 steps = 5 total with intermediate stop)."
+  }
+]
