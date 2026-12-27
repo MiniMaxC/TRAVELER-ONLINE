@@ -206,6 +206,25 @@ function projectMapPoint(x: number, y: number): { mx: number; my: number } {
   return { mx, my };
 }
 
+type Point = {mx:number; my:number};
+const west=120, east=1080, width=east-west;
+function delta(a:Point,b:Point) {
+  const d=b.mx-a.mx;
+  return Math.abs(d)>width/2 ? d-Math.sign(d)*width : d;
+}
+function routePoint(a:Point,b:Point,t:number) {
+  const x=a.mx+delta(a,b)*t;
+  return {mx:x<west?x+width:x>east?x-width:x, my:a.my+(b.my-a.my)*t};
+}
+function routePath(a:Point,b:Point) {
+  const dx=delta(a,b);
+  const start=`M${a.mx} ${a.my}`, end=`L${b.mx} ${b.my}`;
+  if(dx===b.mx-a.mx)return start+end;
+  const edge=dx>0?east:west;
+  const y=a.my+(b.my-a.my)*(edge-a.mx)/dx;
+  return `${start}L${edge} ${y}M${dx>0?west:east} ${y}${end}`;
+}
+
 function getInnerTokenPosition(player: PlayerState): { mx: number; my: number } {
   if (player.activeTicket && player.activeTicket.stepIndex > 0) {
     const fromCity = CITIES[player.activeTicket.fromCityId];
@@ -214,14 +233,7 @@ function getInnerTokenPosition(player: PlayerState): { mx: number; my: number } 
       const t = player.activeTicket.stepIndex / player.activeTicket.totalSteps;
       const a = projectMapPoint(fromCity.x, fromCity.y);
       const b = projectMapPoint(toCity.x, toCity.y);
-      // If wrap-around route across Pacific, clamp near origin/destination edge
-      if (Math.abs(fromCity.x - toCity.x) > 700) {
-        return t < 0.5 ? { mx: a.mx, my: a.my } : { mx: b.mx, my: b.my };
-      }
-      return {
-        mx: a.mx + (b.mx - a.mx) * t,
-        my: a.my + (b.my - a.my) * t,
-      };
+      return routePoint(a,b,t);
     }
   }
   const city = CITIES[player.currentCityId];
@@ -252,7 +264,7 @@ export function BoardView({ route,speed,state, selectedCityId, onSelectCity }: B
     const old=last.current[activePlayerId];
     last.current=marker?{...state.players,[activePlayerId]:displayPlayer}:state.players;
     const svg=surface.current;
-    if(old?.activeTicket && !marker && old.currentCityId!==activePlayer.currentCityId && zoom>1)scale(1);
+    if(old?.activeTicket && !marker && !activeTicket && zoom>1)scale(1);
     if(!old||!svg||!speed)return;
     const count=(activePlayer.outerTokenIndex-old.outerTokenIndex+32)%32;
     const a=getInnerTokenPosition(old),b=getInnerTokenPosition(displayPlayer);
@@ -357,7 +369,7 @@ export function BoardView({ route,speed,state, selectedCityId, onSelectCity }: B
           const aCity = CITIES[rt.from];
           const bCity = CITIES[rt.to];
           if (!aCity || !bCity) return null;
-          if (Math.abs(aCity.x - bCity.x) > 700) return null;
+
           const a = projectMapPoint(aCity.x, aCity.y);
           const b = projectMapPoint(bCity.x, bCity.y);
 
@@ -378,12 +390,10 @@ export function BoardView({ route,speed,state, selectedCityId, onSelectCity }: B
             : '#1b6e44';
 
           return (
-            <line
+            <path
               key={rt.id}
-              x1={a.mx}
-              y1={a.my}
-              x2={b.mx}
-              y2={b.my}
+              d={routePath(a,b)}
+              fill="none" 
               stroke={stroke}
               strokeWidth={isActiveRoute ? 4.2 : isConnectedToSelected ? 2.2 : 1.1}
               strokeOpacity={isActiveRoute ? 1 : isConnectedToSelected ? 0.88 : 0.42}
@@ -396,13 +406,12 @@ export function BoardView({ route,speed,state, selectedCityId, onSelectCity }: B
         {activeTicket && activeMarkers.length > 0 && (() => {
           const fromC = CITIES[activeTicket.fromCityId];
           const toC = CITIES[activeTicket.toCityId];
-          if (!fromC || !toC || Math.abs(fromC.x - toC.x) > 700) return null;
+          if (!fromC || !toC) return null;
           const a = projectMapPoint(fromC.x, fromC.y);
           const b = projectMapPoint(toC.x, toC.y);
           return activeMarkers.map((m, idx) => {
             const t = (idx + 1) / activeTicket.totalSteps;
-            const cx = a.mx + (b.mx - a.mx) * t;
-            const cy = a.my + (b.my - a.my) * t;
+            const {mx:cx,my:cy}=routePoint(a,b,t);
             return (
               <circle
                 key={`active-marker-${idx}`}
@@ -422,7 +431,7 @@ export function BoardView({ route,speed,state, selectedCityId, onSelectCity }: B
           const { mx, my } = projectMapPoint(city.x, city.y);
           const stock = state.citySouvenirStock[city.id] ?? 0;
           const isSelected = route===city.id||selectedCityId === city.id;
-          const isCurrentCity = activePlayer?.currentCityId === city.id;
+          const isCurrentCity = !activeTicket && activePlayer.currentCityId === city.id;
           const curColor = CURRENCIES.currencies[city.currency]?.boardColor ?? '#fff';
           const fill = curColor === 'striped-red-white' ? '#f8d7da' : curColor;
 

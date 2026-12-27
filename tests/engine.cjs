@@ -44,7 +44,13 @@ for(const card of RISK_CARDS.filter(c=>c.effect.type==='DIVERT_TO_CITY')){
     const dismissed=applyAction(JSON.parse(JSON.stringify(drawn)),{type:'DISMISS_CARD_MODAL'});
     const player=dismissed.players[id];
     if(riskAppliesToMode(card,mode)){
+      assert.equal(drawn.players[id].activeTicket.stepIndex,step);
+      assert.equal(applyAction(drawn,{type:'END_TURN'}),drawn);
       assert.equal(player.currentCityId,card.effect.targetCityId);
+      assert.equal(dismissed.phase,'PERIMETER_TURN');
+      const afterRound=applyAction(applyAction(dismissed,{type:'END_TURN'}),{type:'END_TURN'});
+      assert.equal(afterRound.players[id].currentCityId,card.effect.targetCityId);
+      assert.equal(afterRound.players[id].activeTicket,null);
       assert.equal(player.activeTicket,null);
       assert.equal(player.mode,'IN_CITY');
       assert.equal(drawn.activeCardModal.markerTicket.stepIndex,step);

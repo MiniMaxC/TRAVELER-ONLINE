@@ -40,12 +40,12 @@ export default function App() {
   function dispatch(a:GameAction){
     if(!state||busy)return;
     if((a.type==='BUY_TICKET'||a.type==='BUY_SOUVENIR')&&!confirm(a.type==='BUY_TICKET'?'Purchase a ticket to '+CITIES[a.toCityId].name+'?':'Buy this souvenir for £60 equivalent?'))return;
+    const next=applyAction(state,a);
     if(a.type==='DISMISS_CARD_MODAL'&&state.activeCardModal?.markerTicket){
-      setSelectedCityId(state.players[state.turnOrder[state.activePlayerIndex]].currentCityId);
+      setSelectedCityId(next.players[next.turnOrder[next.activePlayerIndex]].currentCityId);
       if(speed){lock(true);setTimeout(()=>lock(false),1100*speed)}
     }
     preview(null);
-    const next=applyAction(state,a);
     if(a.type==='ROLL_PERIMETER'||a.type==='ROLL_TRANSIT'){
       sound('dice');
       if(speed){
@@ -60,7 +60,7 @@ export default function App() {
     if(a.type.startsWith('BUY'))sound('coin');
     commit(next)
   }
-  const [selectedCityId, setSelectedCityId] = useState<string | null>('london');
+  const [selectedCityId, setSelectedCityId] = useState<string | null>(null);
   const [showTrade, setShowTrade] = useState(false);
   const [showReference, setShowReference] = useState(false);
 
@@ -74,7 +74,7 @@ export default function App() {
       <div className="wings">━━ ✦ ━━</div>
       <h1>TRAVELER</h1><b>ONLINE</b>
       <p>Collect souvenirs around the world.<br/>Race home to London.</p>
-      {saved&&<button className="gold" onClick={()=>set(saved)}>Resume · Turn {saved.turnNumber}</button>}
+      {saved&&<button className="gold" onClick={()=>{setSelectedCityId(null);set(saved)}}>Resume · Turn {saved.turnNumber}</button>}
       <button className={saved?'':'gold'} onClick={()=>prepare(true)}>New journey　 →</button>
       <small>LOCAL PLAY　 /　 2–6 TRAVELLERS</small>
     </section>}

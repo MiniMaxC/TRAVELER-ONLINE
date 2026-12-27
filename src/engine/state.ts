@@ -446,15 +446,7 @@ function applyTransitStep(
           }
         } else if (card.effect.type === 'DIVERT_TO_CITY') {
           const targetId = card.effect.targetCityId;
-          nextPlayer = {
-            ...nextPlayer,
-            currentCityId: targetId,
-            activeTicket: null,
-            mode: 'IN_CITY',
-            mustMoveOuterToken: true,
-            boughtSouvenirThisVisit: false,
-          };
-          effectSummary = `Diverted to ${CITIES[targetId]?.name ?? targetId}! Ticket surrendered.`;
+          effectSummary = `Proceed to ${CITIES[targetId].name} and surrender your ticket.`;
         } else if (card.effect.type === 'MISS_TURNS') {
           nextPlayer = {
             ...nextPlayer,
@@ -500,10 +492,26 @@ function applyTransitStep(
 
 export function applyAction(state: GameState, action: GameAction): GameState {
   if (action.type === 'DISMISS_CARD_MODAL') {
+    const modal = state.activeCardModal;
+    const effect = modal?.deck === 'risk' ? RISK_CARD_MAP[modal.cardId]?.effect : undefined;
+    if (modal && !modal.ignoredReason && effect?.type === 'DIVERT_TO_CITY') {
+      const id = state.turnOrder[state.activePlayerIndex];
+      const traveller = state.players[id];
+      const city = CITIES[effect.targetCityId];
+      const arrived: PlayerState = {
+        ...traveller, currentCityId: city.id, activeTicket: null, mode: 'IN_CITY',
+        mustMoveOuterToken: true, boughtSouvenirThisVisit: false,
+      };
+      return {
+        ...state, activeCardModal: null, phase: 'PERIMETER_TURN',
+        players: { ...state.players, [id]: arrived },
+        log: [...state.log, `${traveller.name} arrived in ${city.name} (${city.currency}). Ticket surrendered.`],
+      };
+    }
     return { ...state, activeCardModal: null };
   }
 
-  if (state.phase === 'GAME_OVER') return state;
+  if (state.activeCardModal || state.phase === 'GAME_OVER') return state;
 
   const activeId = state.turnOrder[state.activePlayerIndex];
   const player = state.players[activeId];
